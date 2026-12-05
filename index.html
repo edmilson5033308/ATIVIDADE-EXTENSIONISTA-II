@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parque da Juventude em Movimento</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="topo largura">
+    <p class="bairro">Carandiru · São Paulo</p>
+    <h1>Parque da Juventude<br>em Movimento</h1>
+  </header>
+
+  <main class="largura guia">
+    <nav class="atalhos" aria-label="Seções do guia">
+      <a href="#roteiro" aria-current="page">Roteiro</a>
+      <a href="#chegada">Como chegar</a>
+      <a href="#encontro">Encontro</a>
+    </nav>
+
+    <div class="painel">
+      <section id="roteiro" class="tela" aria-labelledby="titulo-roteiro">
+        <div class="introducao">
+          <h2 id="titulo-roteiro">Caminhada em três paradas</h2>
+          <p>Comece na biblioteca, passe pela área do gramado e volte ao ponto de encontro.</p>
+        </div>
+        <a href="https://commons.wikimedia.org/wiki/File:Parque_da_Juventude.JPG" title="Foto de Peter Louiz · CC BY-SA 3.0 · convertida para WebP" aria-label="Foto de Peter Louiz, CC BY-SA 3.0, convertida para WebP. Abrir a foto original e a licença no Wikimedia Commons."><img class="panorama" src="imagens/parque.webp" alt="Vista panorâmica do Parque da Juventude" width="1024" height="306"></a>
+        <ol class="paradas">
+          <li><h3>Biblioteca</h3><p>Reúna o grupo na área externa, perto da letra B.</p></li>
+          <li><h3>Gramado</h3><p>Siga pelos caminhos sinalizados e faça uma pausa para observar o parque.</p></li>
+          <li><h3>Retorno</h3><p>Volte à biblioteca e compartilhe com o grupo o que chamou sua atenção.</p></li>
+        </ol>
+      </section>
+
+      <section id="chegada" class="tela" aria-labelledby="titulo-chegada">
+        <div class="introducao">
+          <h2 id="titulo-chegada">Da estação à biblioteca</h2>
+          <p>Desça na estação Carandiru, na Linha 1–Azul, e use a entrada do parque próxima à estação. O ponto de encontro fica na área externa da Biblioteca de São Paulo.</p>
+          <p><strong>Av. Cruzeiro do Sul, 2.630, São Paulo/SP</strong></p>
+          <a class="botao" href="https://maps.app.goo.gl/YA8KqxDM7qGDDZ7r9" target="_blank" rel="noopener">Abrir mapa</a>
+        </div>
+        <div class="fotos">
+          <figure><img src="imagens/metro.webp" alt="Área do parque com a linha elevada do metrô ao fundo" loading="lazy"><figcaption>Vista em direção ao metrô</figcaption></figure>
+          <figure><a href="https://commons.wikimedia.org/wiki/File:Biblioteca_de_S%C3%A3o_Paulo.JPG" title="Foto de Peter Louiz · CC BY-SA 3.0 · convertida para WebP" aria-label="Foto de Peter Louiz, CC BY-SA 3.0, convertida para WebP. Abrir a foto original e a licença no Wikimedia Commons."><img src="imagens/biblioteca.webp" alt="Fachada da biblioteca com a letra B na área externa" loading="lazy"></a><figcaption>Ponto de encontro</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="encontro" class="tela" aria-labelledby="titulo-encontro">
+        <div class="introducao">
+          <h2 id="titulo-encontro">Caminhada em grupo</h2>
+          <p>O encontro começa do lado de fora da biblioteca. A data e o horário serão combinados com o grupo.</p>
+          <button class="botao" id="interesse" type="button" aria-pressed="false">Marcar interesse</button>
+          <p id="aviso" role="status">Sua escolha fica neste navegador.</p>
+        </div>
+        <img class="encontro-foto" src="imagens/gramado.webp" alt="Gramado próximo aos caminhos do parque" loading="lazy">
+      </section>
+    </div>
+  </main>
+
+  <footer class="largura rodape">
+    <p>Projeto acadêmico de Edmilson Costa de Sousa</p>
+  </footer>
+</body>
+</html>

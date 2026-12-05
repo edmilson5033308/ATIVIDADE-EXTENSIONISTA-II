@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #222326;
+  color: #f2f2f0;
+  font: 1rem/1.55 Arial, sans-serif;
+}
+
+.largura { width: min(100% - 2rem, 980px); margin-inline: auto; }
+a { color: inherit; }
+img { display: block; width: 100%; height: auto; }
+.topo { padding: 2.4rem 0 1.5rem; }
+.bairro { margin: 0 0 .7rem; color: #ffff00; }
+h1, h2, h3 { line-height: 1.1; margin: 0; }
+h1 { font-size: clamp(2.3rem, 7vw, 4.25rem); letter-spacing: -.045em; }
+h2 { font-size: clamp(1.65rem, 4vw, 2.5rem); }
+h3 { font-size: 1.15rem; }
+.guia { display: grid; grid-template-columns: 145px minmax(0, 1fr); align-items: start; }
+.atalhos { display: grid; gap: .35rem; padding: .3rem .7rem .3rem 0; }
+.atalhos a { display: block; padding: .62rem .75rem; text-decoration: none; border: 1px solid #f2f2f0; }
+.atalhos a[aria-current] { background: #ffff00; color: #222326; border-color: #ffff00; font-weight: bold; }
+.painel { background: #f2f2f0; color: #222326; }
+.tela + .tela { border-top: 1px solid #222326; }
+.tela { scroll-margin-top: .5rem; }
+.introducao { padding: 1.5rem; }
+.introducao p:last-child { margin-bottom: 0; }
+.panorama { aspect-ratio: 1024 / 306; object-fit: cover; }
+.paradas { margin: 0; padding: 0; list-style: none; counter-reset: parada; display: grid; grid-template-columns: repeat(3, 1fr); }
+.paradas li { padding: 1.25rem; counter-increment: parada; }
+.paradas li + li { border-left: 1px solid #222326; }
+.paradas li::before { content: counter(parada, decimal-leading-zero); display: inline-block; padding: .15rem .4rem; margin-bottom: .55rem; background: #ffff00; font-weight: bold; }
+.paradas p { margin: .5rem 0 0; }
+.fotos { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 0 1.5rem 1.5rem; }
+figure { margin: 0; }
+figcaption { margin-top: .3rem; font-size: .9rem; }
+.encontro-foto { max-height: 300px; object-fit: contain; background: #222326; }
+.botao { display: inline-block; padding: .65rem .9rem; background: #ffff00; border: 1px solid #222326; color: #222326; font: inherit; font-weight: bold; text-decoration: none; cursor: pointer; }
+.botao:hover, .atalhos a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px dashed currentColor; outline-offset: 3px; }
+.rodape { padding: 1rem 0 2rem; }
+summary { cursor: pointer; }
+
+@media (max-width: 650px) {
+  .guia { display: block; }
+  .atalhos { display: flex; flex-wrap: wrap; padding: 0 0 .65rem; }
+  .paradas, .fotos { grid-template-columns: 1fr; }
+  .paradas li + li { border-left: 0; border-top: 1px solid #222326; }
+}
